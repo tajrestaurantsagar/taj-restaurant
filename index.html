@@ -41,6 +41,9 @@ section{position:relative;padding:clamp(64px,9vw,110px) 0;scroll-margin-top:84px
   background:radial-gradient(340px circle at var(--cx,50%) var(--cy,50%),rgba(245,158,11,.13),transparent 65%)}
 @media(pointer:fine){#cursorGlow.on{opacity:1}}
 
+/* ---------- cursor bhaap trail (desktop mouse) ---------- */
+#cursorSteam{position:fixed;inset:0;width:100%;height:100dvh;z-index:61;pointer-events:none}
+
 /* ---------- nav ---------- */
 .topnav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;
   display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:999px;
@@ -370,6 +373,7 @@ footer .faddr a{color:var(--gold)}
 </head>
 <body>
 <div id="cursorGlow" aria-hidden="true"></div>
+<canvas id="cursorSteam" aria-hidden="true"></canvas>
 <canvas id="atmoCanvas" aria-hidden="true"></canvas>
 <canvas id="scrollSteam" aria-hidden="true"></canvas>
 <style>
@@ -1624,6 +1628,64 @@ if(FINE&&!RM){
       glow.style.setProperty("--cx",cPend.clientX+"px");
       glow.style.setProperty("--cy",cPend.clientY+"px")});
   },{passive:true});
+}
+
+/* cursor bhaap trail: arrow jahan jaye, wahan garam khane jaisi bhaap uthe (sirf mouse/pen, touch par nahi) */
+if(FINE&&!RM){
+  var steamC=$("#cursorSteam"),steamX=steamC.getContext("2d"),steamPs=[],steamRaf=0,steamLastFrame=0;
+  var steamSprite=document.createElement("canvas");steamSprite.width=steamSprite.height=128;
+  var ssx=steamSprite.getContext("2d"),sg=ssx.createRadialGradient(64,64,4,64,64,62);
+  sg.addColorStop(0,"rgba(255,248,230,.9)");sg.addColorStop(.4,"rgba(255,241,214,.42)");sg.addColorStop(1,"rgba(255,241,214,0)");
+  ssx.fillStyle=sg;ssx.fillRect(0,0,128,128);
+  function sizeSteam(){steamC.width=window.innerWidth;steamC.height=window.innerHeight}
+  sizeSteam();window.addEventListener("resize",sizeSteam);
+  var lastMX=null,lastMY=null,steamCarry=0;
+  function steamPuff(x,y,speed){
+    if(steamPs.length>=40)steamPs.shift();
+    steamPs.push({x:x+(Math.random()*10-5),y:y+4+(Math.random()*6-3),
+      r:15+Math.random()*13+Math.min(speed,60)*0.12,
+      vy:34+Math.random()*30,sway:Math.random()*6.28,swaySpd:1.6+Math.random()*1.6,
+      life:0,max:1.3+Math.random()*0.8,a:0.22+Math.random()*0.13});
+  }
+  function drawSteam(t){
+    steamRaf=0;
+    var dt=steamLastFrame?Math.min((t-steamLastFrame)/1000,0.05):0.016;steamLastFrame=t;
+    steamX.clearRect(0,0,steamC.width,steamC.height);
+    steamPs=steamPs.filter(function(p){return p.life<p.max});
+    steamPs.forEach(function(p){
+      p.life+=dt;p.y-=p.vy*dt;p.vy+=14*dt;p.sway+=p.swaySpd*dt;p.r+=26*dt;
+      var k=p.life/p.max,alpha=p.a*Math.sin(Math.PI*Math.min(k,1));
+      steamX.save();steamX.globalAlpha=alpha;
+      steamX.translate(p.x+Math.sin(p.sway)*13,p.y);
+      steamX.rotate(Math.sin(p.sway)*0.32);
+      steamX.drawImage(steamSprite,-p.r,-p.r*0.78,p.r*2,p.r*1.56);
+      steamX.restore();
+    });
+    if(steamPs.length)steamRaf=requestAnimationFrame(drawSteam);
+    else{steamLastFrame=0;steamX.clearRect(0,0,steamC.width,steamC.height)}
+  }
+  document.addEventListener("pointermove",function(e){
+    if(e.pointerType==="touch")return;
+    if(lastMX===null){lastMX=e.clientX;lastMY=e.clientY;return}
+    var dx=e.clientX-lastMX,dy=e.clientY-lastMY,dist=Math.hypot(dx,dy);
+    if(dist>320){lastMX=e.clientX;lastMY=e.clientY;steamCarry=0;return}
+    var carry0=steamCarry;steamCarry+=dist;
+    var spawned=0;
+    while(steamCarry>=20&&spawned<4){
+      steamCarry-=20;spawned++;
+      var f=dist?Math.min(Math.max((spawned*20-carry0)/dist,0),1):1;
+      steamPuff(lastMX+dx*f,lastMY+dy*f,dist);
+    }
+    if(spawned===4)steamCarry=Math.min(steamCarry,19);
+    lastMX=e.clientX;lastMY=e.clientY;
+    if(spawned&&!document.hidden&&!steamRaf)steamRaf=requestAnimationFrame(drawSteam);
+  },{passive:true});
+  document.addEventListener("mouseleave",function(){lastMX=null;lastMY=null;steamCarry=0});
+  document.addEventListener("visibilitychange",function(){
+    if(document.hidden){steamPs=[];steamCarry=0;lastMX=null;lastMY=null;
+      if(steamRaf)cancelAnimationFrame(steamRaf);steamRaf=0;steamLastFrame=0;
+      steamX.clearRect(0,0,steamC.width,steamC.height)}
+  });
 }
 
 /* ---------------- reveal / counters / scrollspy ---------------- */
