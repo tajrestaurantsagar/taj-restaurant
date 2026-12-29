@@ -1,0 +1,1257 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3d0a0a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27b%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%236d1414%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%232b0707%27%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23fff3c4%27%2F%3E%3Cstop%20offset%3D%27.45%27%20stop-color%3D%27%23e9c766%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23b8860b%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27url%28%23b%29%27%2F%3E%3Crect%20x%3D%272.5%27%20y%3D%272.5%27%20width%3D%2759%27%20height%3D%2759%27%20rx%3D%2712%27%20fill%3D%27none%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%27.55%27%20stroke-width%3D%272%27%2F%3E%3Cpath%20d%3D%27M16%2013h32v11h-4v-3h-8.5v20H39v6H25v-6h3.5V21H20v3h-4z%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Cpath%20d%3D%27M32%2050l3%203-3%203-3-3z%27%20fill%3D%27%23e9c766%27%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27b%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%236d1414%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%232b0707%27%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23fff3c4%27%2F%3E%3Cstop%20offset%3D%27.45%27%20stop-color%3D%27%23e9c766%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23b8860b%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27url%28%23b%29%27%2F%3E%3Crect%20x%3D%272.5%27%20y%3D%272.5%27%20width%3D%2759%27%20height%3D%2759%27%20rx%3D%2712%27%20fill%3D%27none%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%27.55%27%20stroke-width%3D%272%27%2F%3E%3Cpath%20d%3D%27M16%2013h32v11h-4v-3h-8.5v20H39v6H25v-6h3.5V21H20v3h-4z%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Cpath%20d%3D%27M32%2050l3%203-3%203-3-3z%27%20fill%3D%27%23e9c766%27%2F%3E%3C%2Fsvg%3E">
+<title>Taj Restaurant — Admin Panel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#160d08; --bg2:#201209; --panel:#2a180c; --panel2:#341d0f;
+  --cream:#fdf3e3; --muted:#d8bfa3; --faint:#a98a6d;
+  --saffron:#f59e0b; --gold:#fbbf24; --flame:#ea580c; --maroon:#7f1d1d;
+  --line:rgba(251,191,36,.18); --glass:rgba(32,18,9,.72);
+  --shadow:0 24px 60px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hind",system-ui,sans-serif;color:var(--cream);line-height:1.55;min-height:100dvh;
+  background:radial-gradient(900px 500px at 50% -10%,rgba(234,88,12,.22),transparent 60%),
+             radial-gradient(700px 420px at 5% 105%,rgba(245,158,11,.1),transparent 60%),var(--bg);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;min-height:2.25rem}
+a{color:inherit}
+h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.12}
+::selection{background:var(--saffron);color:#1a0f05}
+.toast{position:fixed;left:50%;bottom:calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:300;
+  transform:translate(-50%,24px);opacity:0;pointer-events:none;transition:.45s cubic-bezier(.2,.9,.3,1.2);
+  background:linear-gradient(120deg,#3b2410,#2a180c);border:1px solid rgba(251,191,36,.5);color:var(--cream);
+  padding:13px 22px;border-radius:999px;font-weight:700;box-shadow:var(--shadow);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* ---------- offer banner + admin panel ---------- */
+.admin-shell{width:min(980px,96vw);margin:18px auto calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:linear-gradient(170deg,#2e1a0d,#1c1007);border:1px solid rgba(251,191,36,.35);border-radius:26px;
+  box-shadow:0 40px 100px rgba(0,0,0,.7);padding:clamp(18px,4vw,34px)}
+.admin-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.admin-head h2{font-size:clamp(1.5rem,5vw,2.1rem)}
+.admin-head h2 em{color:var(--gold);font-style:italic}
+.admin-sub{color:var(--muted);font-weight:600;margin-top:4px}
+.admin-status{margin:16px 0;padding:13px 16px;border-radius:16px;border:1px dashed rgba(251,191,36,.5);
+  background:rgba(245,158,11,.09);color:#f3d9a4;font-weight:700;line-height:1.6}
+.admin-status.ok{border-style:solid;border-color:rgba(74,222,128,.5);background:rgba(74,222,128,.09);color:#bbf7d0}
+.admin-status.err{border-color:rgba(248,113,113,.55);background:rgba(248,113,113,.1);color:#fecaca}
+.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.admin-tabs button{border:1px solid var(--line);background:rgba(245,158,11,.07);color:var(--muted);
+  border-radius:999px;padding:10px 17px;font-weight:800;transition:.25s}
+.admin-tabs button.active{background:linear-gradient(120deg,#fde68a,var(--saffron));color:#1a0f05;border-color:transparent}
+.admin-pane{display:none}
+.admin-pane.active{display:block}
+.admin-form{display:grid;grid-template-columns:1fr 1fr;gap:13px;background:rgba(0,0,0,.22);
+  border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:18px}
+.admin-form h3{grid-column:1/-1;font-size:1.2rem;color:var(--gold)}
+.admin-form .full{grid-column:1/-1}
+.admin-field{display:grid;gap:6px}
+.admin-field label{font-weight:800;font-size:.86rem;color:var(--muted)}
+.admin-field input,.admin-field select,.admin-field textarea{width:100%;background:#160d08;color:var(--cream);
+  border:1px solid var(--line);border-radius:13px;padding:12px 13px;font:inherit;min-height:48px}
+.admin-field textarea{min-height:84px;resize:vertical}
+.admin-field input:focus,.admin-field select:focus,.admin-field textarea:focus{outline:none;border-color:var(--saffron);
+  box-shadow:0 0 0 3px rgba(245,158,11,.2)}
+.admin-checks{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.admin-checks label{display:flex;gap:8px;align-items:center;font-weight:700;color:#f3e2c8;cursor:pointer}
+.admin-checks input{width:21px;height:21px;accent-color:var(--saffron)}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;grid-column:1/-1}
+.admin-btn{border:0;border-radius:999px;padding:12px 22px;font-weight:800;background:linear-gradient(120deg,#fde68a,var(--saffron));
+  color:#1a0f05;box-shadow:0 8px 22px rgba(245,158,11,.3);transition:.25s}
+.admin-btn:active{transform:scale(.97)}
+.admin-btn.ghost{background:rgba(245,158,11,.1);color:var(--gold);border:1px solid rgba(251,191,36,.45);box-shadow:none}
+.admin-btn.danger{background:rgba(220,38,38,.16);color:#fca5a5;border:1px solid rgba(248,113,113,.5);box-shadow:none}
+.admin-btn.small{padding:8px 15px;font-size:.86rem;min-height:40px}
+.admin-btn:disabled{opacity:.45;cursor:not-allowed}
+.admin-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.admin-tools input,.admin-tools select{flex:1;min-width:150px;background:#160d08;color:var(--cream);
+  border:1px solid var(--line);border-radius:13px;padding:12px 13px;font:inherit;min-height:48px}
+.admin-list{display:grid;gap:11px}
+.admin-row{display:flex;gap:13px;align-items:center;background:rgba(0,0,0,.24);border:1px solid var(--line);
+  border-radius:17px;padding:12px 14px;flex-wrap:wrap}
+.admin-row img{width:58px;height:58px;object-fit:cover;border-radius:13px;flex:none;background:#3a2110}
+.admin-row .grow{flex:1;min-width:170px}
+.admin-row b{display:block;font-size:1rem}
+.admin-row small{color:var(--muted);font-weight:600;line-height:1.45;display:block}
+.admin-row .price-tag{color:var(--gold);font-weight:900;white-space:nowrap}
+.admin-row.off{opacity:.55}
+.admin-pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.72rem;font-weight:800;
+  background:rgba(245,158,11,.16);color:var(--gold);border:1px solid rgba(251,191,36,.4);margin-left:6px;vertical-align:2px}
+.admin-pill.green{background:rgba(74,222,128,.13);color:#86efac;border-color:rgba(74,222,128,.45)}
+.admin-pill.red{background:rgba(248,113,113,.13);color:#fca5a5;border-color:rgba(248,113,113,.45)}
+.admin-empty{text-align:center;color:var(--faint);font-weight:700;padding:26px 12px;border:1px dashed var(--line);border-radius:17px}
+.admin-steps{line-height:1.85;color:#f3e2c8;font-weight:600;padding-left:22px}
+.admin-steps b{color:var(--gold)}
+.admin-code{background:#0d0703;border:1px solid var(--line);border-radius:16px;padding:15px;overflow-x:auto;
+  font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;line-height:1.6;color:#fde68a;white-space:pre;margin:12px 0}
+.admin-note{color:var(--muted);font-weight:600;line-height:1.7;margin:10px 0}
+.admin-imgprev{width:110px;height:82px;object-fit:cover;border-radius:13px;border:1px solid var(--line);display:none}
+.admin-imgprev.show{display:block}
+.booking-items{background:rgba(245,158,11,.07);border-radius:12px;padding:9px 12px;margin-top:8px;
+  font-size:.9rem;color:#f3e2c8;line-height:1.65}
+.admin-row select{background:#160d08;color:var(--cream);border:1px solid var(--line);border-radius:11px;
+  padding:9px 10px;font:inherit;font-weight:700;min-height:42px}
+@media(max-width:640px){
+  .admin-form{grid-template-columns:1fr;padding:15px}
+  .admin-shell{width:100vw;margin:0;border-radius:0;min-height:100dvh;border:0;
+    padding:18px 15px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .admin-tabs button{padding:9px 13px;font-size:.88rem}
+  .admin-row img{width:48px;height:48px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= ADMIN PANEL (Firebase) =================
+  Firebase setup HO GAYA hai: project taj-restaurant-2ee8a (free
+  Spark), asal config neeche script me laga hai, admin login
+  nilaymotabhai@gmail.com, Firestore (asia-south1) + rules publish.
+  Bacha kaam: index.html + admin.html GitHub repo root me upload,
+  phir yahan login karke ek baar Seed dabao.
+  Firestore Rules (pehle se publish hain, sirf reference ke liye):
+
+  rules_version = '2';
+  service cloud.firestore {
+    match /databases/{database}/documents {
+      function isAdmin() {
+        return request.auth != null
+          && request.auth.token.email == 'nilaymotabhai@gmail.com';
+      }
+      match /dishes/{id}      { allow read: if true; allow write: if isAdmin(); }
+      match /packs/{id}       { allow read: if true; allow write: if isAdmin(); }
+      match /reviews/{id}     { allow read: if true; allow write: if isAdmin(); }
+      match /textReviews/{id} { allow read: if true; allow write: if isAdmin(); }
+      match /settings/{id}    { allow read: if true; allow write: if isAdmin(); }
+      match /bookings/{id} {
+        allow create: if request.resource.data.status == 'New'
+                      && request.resource.data.total is number
+                      && request.resource.data.total >= 0
+                      && request.resource.data.total < 100000;
+        allow read, update, delete: if isAdmin();
+      }
+    }
+  }
+
+  Note: Firebase config ki apiKey password NAHI hoti — wo website me
+  dikhna normal hai. Asli suraksha upar wale Rules + admin login se aati hai.
+=========================================================== -->
+<main class="admin-shell">
+    <div class="admin-head">
+      <div>
+        <h2>Taj <em>Admin Panel</em></h2>
+        <p class="admin-sub">Menu, price, photo, offer — sab yahan se badlo, customers ko turant dikhega.</p>
+      </div>
+      <a class="admin-btn ghost" id="adminClose" href="index.html" style="display:inline-flex;align-items:center;text-decoration:none">🌐 Website Dekho</a>
+    </div>
+
+    <div class="admin-status" id="adminStatus">Admin panel khul raha hai…</div>
+
+    <!-- Login -->
+    <form class="admin-form" id="adminLoginForm" autocomplete="on">
+      <h3>🔐 Admin Login</h3>
+      <div class="admin-field"><label for="adminEmail">Admin Email</label>
+        <input id="adminEmail" type="email" value="nilaymotabhai@gmail.com" placeholder="tumhara@email.com" autocomplete="username"></div>
+      <div class="admin-field"><label for="adminPass">Password</label>
+        <input id="adminPass" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+      <div class="admin-actions">
+        <button class="admin-btn" type="submit" id="adminLoginBtn">Login Karo</button>
+        <button class="admin-btn ghost" type="button" id="adminSetupJump">Setup steps dekho ↓</button>
+      </div>
+    </form>
+
+    <!-- Panel (login ke baad) -->
+    <div id="adminPanel" hidden>
+      <div class="admin-actions" style="margin-bottom:6px">
+        <span class="admin-pill green" id="adminWho"></span>
+        <button class="admin-btn ghost small" type="button" id="adminSeedBtn">🌱 Pehli baar data upload karo (Seed)</button>
+        <button class="admin-btn danger small" type="button" id="adminLogoutBtn">Logout</button>
+      </div>
+
+      <div class="admin-tabs" role="tablist" aria-label="Admin sections">
+        <button type="button" data-atab="dishes" class="active">🍽️ Dishes</button>
+        <button type="button" data-atab="packs">🎁 Packs / Offers</button>
+        <button type="button" data-atab="reviews">📸 Reviews</button>
+        <button type="button" data-atab="settings">⚙️ Settings</button>
+        <button type="button" data-atab="bookings">📋 Bookings</button>
+        <button type="button" data-atab="setup">🛠️ Setup Guide</button>
+      </div>
+
+      <!-- DISHES -->
+      <div class="admin-pane active" data-apane="dishes">
+        <form class="admin-form" id="dishForm">
+          <h3 id="dishFormTitle">➕ Nayi Dish Add Karo</h3>
+          <input type="hidden" id="dishId">
+          <div class="admin-field"><label>Dish ka naam *</label><input id="dishName" placeholder="Jaise: Paneer Butter Masala" required></div>
+          <div class="admin-field"><label>Price (₹) *</label><input id="dishPrice" type="number" min="0" step="1" placeholder="279" required></div>
+          <div class="admin-field"><label>Category</label>
+            <select id="dishCat">
+              <option value="starters">Starters</option><option value="main">Main Course</option>
+              <option value="biryani">Biryani &amp; Rice</option><option value="breads">Roti–Naan</option>
+              <option value="chinese">Chinese</option><option value="desserts">Meetha &amp; Thanda</option>
+            </select></div>
+          <div class="admin-field"><label>Veg / Non-veg</label>
+            <select id="dishVeg"><option value="1">🟢 Veg</option><option value="0">🔴 Non-veg</option></select></div>
+          <div class="admin-field full"><label>Description (chhoti si line)</label>
+            <textarea id="dishDesc" placeholder="Naram paneer, makhan-tamatar ki resham jaisi gravy."></textarea></div>
+          <div class="admin-field"><label>Photo ka link (URL) — ya neeche se upload karo</label>
+            <input id="dishImg" placeholder="https://… ya assets/paneer-tikka.jpg"></div>
+          <div class="admin-field"><label>Photo upload karo (phone se)</label>
+            <input id="dishFile" type="file" accept="image/*"></div>
+          <div class="admin-field"><label>Badge (jaise Bestseller — khaali chhodo to nahi dikhega)</label>
+            <input id="dishBadge" placeholder="Bestseller"></div>
+          <div class="admin-field"><label>Order number (chhota = pehle dikhega)</label>
+            <input id="dishSort" type="number" step="1" placeholder="100"></div>
+          <div class="full"><img class="admin-imgprev" id="dishImgPrev" alt="Dish photo preview"></div>
+          <div class="admin-checks full">
+            <label><input type="checkbox" id="dishSpicy"> 🌶️ Teekha</label>
+            <label><input type="checkbox" id="dishSpecial"> ⭐ Specials me dikhao</label>
+            <label><input type="checkbox" id="dishAvailable" checked> ✅ Available (customers ko dikhe)</label>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" type="submit">💾 Dish Save Karo</button>
+            <button class="admin-btn ghost" type="button" id="dishCancelEdit" hidden>Edit Cancel</button>
+          </div>
+        </form>
+        <div class="admin-tools">
+          <input id="dishSearch" type="search" placeholder="🔍 Dish dhundho…">
+          <select id="dishFilterCat">
+            <option value="all">Saari categories</option><option value="starters">Starters</option>
+            <option value="main">Main Course</option><option value="biryani">Biryani &amp; Rice</option>
+            <option value="breads">Roti–Naan</option><option value="chinese">Chinese</option>
+            <option value="desserts">Meetha &amp; Thanda</option>
+          </select>
+        </div>
+        <div class="admin-list" id="dishList"></div>
+      </div>
+
+      <!-- PACKS -->
+      <div class="admin-pane" data-apane="packs">
+        <form class="admin-form" id="packForm">
+          <h3 id="packFormTitle">➕ Naya Pack / Offer Add Karo</h3>
+          <input type="hidden" id="packId">
+          <div class="admin-field"><label>Pack ka naam *</label><input id="packName" placeholder="Jaise: Family Combo" required></div>
+          <div class="admin-field"><label>Price (₹) *</label><input id="packPrice" type="number" min="0" step="1" placeholder="799" required></div>
+          <div class="admin-field"><label>Purana price (₹, kata hua dikhega)</label><input id="packOld" type="number" min="0" step="1" placeholder="1049"></div>
+          <div class="admin-field"><label>Kiske liye hai</label><input id="packFor" placeholder="4-5 logo ki poori daawat"></div>
+          <div class="admin-field full"><label>Pack me kya-kya hai (har line me ek cheez)</label>
+            <textarea id="packItems" placeholder="Dal makhani + paneer sabzi&#10;2 butter naan + jeera rice&#10;Gulab jamun (2 pc)"></textarea></div>
+          <div class="admin-checks full">
+            <label><input type="checkbox" id="packFeatured"> ⭐ Sabse Popular (highlight karo)</label>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" type="submit">💾 Pack Save Karo</button>
+            <button class="admin-btn ghost" type="button" id="packCancelEdit" hidden>Edit Cancel</button>
+          </div>
+        </form>
+        <div class="admin-list" id="packList"></div>
+      </div>
+
+      <!-- REVIEWS -->
+      <div class="admin-pane" data-apane="reviews">
+        <form class="admin-form" id="guestForm">
+          <h3 id="guestFormTitle">📸 Guest Photo Add Karo</h3>
+          <input type="hidden" id="guestId">
+          <div class="admin-field full"><label>Caption *</label>
+            <input id="guestCap" placeholder="Family dinner ka sukoon — garam khana, apno ka saath" required></div>
+          <div class="admin-field"><label>Chhota tag</label><input id="guestTag" placeholder="★ Family dinner"></div>
+          <div class="admin-field"><label>Photo ka link (URL) — ya upload karo</label>
+            <input id="guestImg" placeholder="https://… ya assets/guest-family-dinner.jpg"></div>
+          <div class="admin-field"><label>Photo upload karo (phone se)</label>
+            <input id="guestFile" type="file" accept="image/*"></div>
+          <div class="full"><img class="admin-imgprev" id="guestImgPrev" alt="Guest photo preview"></div>
+          <div class="admin-actions">
+            <button class="admin-btn" type="submit">💾 Photo Save Karo</button>
+            <button class="admin-btn ghost" type="button" id="guestCancelEdit" hidden>Edit Cancel</button>
+          </div>
+        </form>
+        <div class="admin-list" id="guestList" style="margin-bottom:22px"></div>
+
+        <form class="admin-form" id="reviewForm">
+          <h3 id="reviewFormTitle">⭐ Text Review Add Karo</h3>
+          <input type="hidden" id="reviewId">
+          <div class="admin-field"><label>Customer ka naam *</label><input id="reviewName" placeholder="Ramesh Gupta" required></div>
+          <div class="admin-field"><label>Stars (1–5)</label>
+            <select id="reviewStars"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+          <div class="admin-field"><label>Mauka (jaise Family dinner)</label><input id="reviewMeta" placeholder="Family dinner"></div>
+          <div class="admin-field"><label>Dish ka naam</label><input id="reviewDish" placeholder="Butter Chicken"></div>
+          <div class="admin-field full"><label>Review *</label>
+            <textarea id="reviewText" placeholder="Butter chicken ekdam hotel wala swaad!" required></textarea></div>
+          <div class="admin-actions">
+            <button class="admin-btn" type="submit">💾 Review Save Karo</button>
+            <button class="admin-btn ghost" type="button" id="reviewCancelEdit" hidden>Edit Cancel</button>
+          </div>
+        </form>
+        <div class="admin-list" id="reviewList"></div>
+      </div>
+
+      <!-- SETTINGS -->
+      <div class="admin-pane" data-apane="settings">
+        <form class="admin-form" id="settingsForm">
+          <h3>⚙️ Restaurant Settings</h3>
+          <div class="admin-field full"><label>Address</label>
+            <input id="setAddress" placeholder="Makronia Highway Road, Sagar"></div>
+          <div class="admin-field"><label>WhatsApp / Phone number (91 ke saath)</label>
+            <input id="setWhatsapp" inputmode="tel" placeholder="917067967637"></div>
+          <div class="admin-field"><label>Instagram link</label>
+            <input id="setInstagram" placeholder="https://www.instagram.com/devv____97/"></div>
+          <div class="admin-field full"><label>Khulne ka time (hours)</label>
+            <input id="setHours" placeholder="Roz subah 11 baje – raat 11 baje"></div>
+          <div class="admin-field full"><label>Offer banner ka text (website ke upar dikhega)</label>
+            <input id="setOffer" placeholder="🎉 Aaj Family Combo par khaas offer — WhatsApp par order karo!"></div>
+          <div class="admin-checks full">
+            <label><input type="checkbox" id="setOfferOn"> 📣 Offer banner dikhao</label>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-btn" type="submit">💾 Settings Save Karo</button>
+          </div>
+        </form>
+        <p class="admin-note">Settings save karte hi website par address, number, Instagram, time aur offer banner sab customers ke liye badal jayega. Booking aur order naye WhatsApp number par jayenge.</p>
+      </div>
+
+      <!-- BOOKINGS -->
+      <div class="admin-pane" data-apane="bookings">
+        <p class="admin-note">Website se aayi table booking aur plate order yahan dikhenge (sabse nayi pehle). WhatsApp par bhi jaari rahenge. Status badlo — New / Confirmed / Done / Cancelled.</p>
+        <div class="admin-list" id="bookingList"><div class="admin-empty">Bookings load ho rahi hain…</div></div>
+      </div>
+
+      <!-- SETUP (login ke baad bhi) -->
+      <div class="admin-pane" data-apane="setup">
+        <div id="setupGuideInner"></div>
+      </div>
+    </div>
+
+    <!-- Setup guide (login se pehle / Firebase connect nahi hai tab) -->
+    <div id="adminSetupBox" hidden>
+      <h3 style="color:var(--gold);margin:8px 0 12px;font-size:1.25rem">🛠️ Setup — Firebase ho gaya, bas ye bacha hai</h3>
+      <div id="setupGuideOuter"></div>
+    </div>
+  </main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+
+"use strict";
+var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function $(s,c){return (c||document).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+function inr(n){return "₹"+(+n||0).toLocaleString("en-IN")}
+function esc(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+var toastTimer=null;
+function toast(msg){
+  var t=$("#toast");t.textContent=msg;t.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show")},2600);
+}
+function copyText(text,msg){
+  function done(){toast(msg)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,function(){fallback()});
+  }else fallback();
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");done()}catch(e){toast("Copy nahi hua — text select karke copy karo")}
+    ta.remove();
+  }
+}
+/* ---- built-in default data (Seed ke liye; website par bhi yahi hai) ---- */
+
+var CATS=[
+ {id:"all",label:"Sab Kuch"},
+ {id:"starters",label:"Starters"},
+ {id:"main",label:"Main Course"},
+ {id:"biryani",label:"Biryani & Rice"},
+ {id:"breads",label:"Roti–Naan"},
+ {id:"chinese",label:"Chinese"},
+ {id:"desserts",label:"Meetha & Thanda"}
+];
+var MENU=[
+ {id:"paneer-tikka",cat:"starters",name:"Paneer Tikka Angara",price:249,veg:1,badge:"Bestseller",spicy:1,img:"assets/paneer-tikka.jpg",desc:"Dhuaan-daar angara masala, shimla mirch-pyaaz ke saath tandoor se seedha plate me."},
+ {id:"hara-bhara",cat:"starters",name:"Hara Bhara Kebab",price:199,veg:1,desc:"Palak, matar aur aloo ke kurkure kebab, pudina chutney ke saath."},
+ {id:"malai-tikka",cat:"starters",name:"Chicken Malai Tikka",price:299,veg:0,badge:"Chef Special",desc:"Cream-cheese marinade me ghula hua naram chicken, munh me melt."},
+ {id:"tandoori",cat:"starters",name:"Tandoori Chicken (Half)",price:329,veg:0,spicy:1,img:"assets/tandoori.jpg",desc:"Laal masala, nimbu aur pyaaz — tandoor ki asli pehchan."},
+ {id:"samosa-chaat",cat:"starters",name:"Samosa Chaat",price:129,veg:1,img:"assets/samosa-chaat.jpg",desc:"Toota samosa, dahi, imli-pudina chutney aur sev ki barsaat."},
+ {id:"crispy-corn",cat:"starters",name:"Crispy Corn Salt & Pepper",price:189,veg:1,desc:"Sunehre kurkure dane, kali mirch ka halka jhatka."},
+
+ {id:"butter-chicken",cat:"main",name:"Butter Chicken",price:349,veg:0,badge:"Bestseller",img:"assets/hero-butter-chicken.jpg",desc:"Makhani tamatar gravy, cream ki dhaar — naan dubo kar khao."},
+ {id:"paneer-bm",cat:"main",name:"Paneer Butter Masala",price:279,veg:1,badge:"Bestseller",desc:"Naram paneer, makhan-tamatar ki resham jaisi gravy."},
+ {id:"dal-makhani",cat:"main",name:"Dal Makhani",price:229,veg:1,img:"assets/dal-makhani.jpg",desc:"Raat bhar dheemi aanch par paki kaali dal, upar safed makhan."},
+ {id:"kadhai-paneer",cat:"main",name:"Kadhai Paneer",price:269,veg:1,spicy:1,desc:"Kadhai masala, adrak ke lachhe aur hari mirch ka tadka."},
+ {id:"shahi-paneer",cat:"main",name:"Shahi Paneer",price:259,veg:1,desc:"Kaju-magaz ki shaahi gravy, halki meethi, bachcho ki pasand."},
+ {id:"chicken-curry",cat:"main",name:"Dhaba Chicken Curry",price:319,veg:0,spicy:1,desc:"Desi ghee, khade masale aur dhaba wala teekha swaad."},
+ {id:"rogan-josh",cat:"main",name:"Mutton Rogan Josh",price:399,veg:0,spicy:1,badge:"Chef Special",desc:"Dheemi aanch par gala mutton, laal rogan wali gravy."},
+ {id:"mix-veg",cat:"main",name:"Mix Veg Handi",price:219,veg:1,desc:"Mausam ki sabziyan, handi masala me lipti hui."},
+ {id:"chole",cat:"main",name:"Chole Bhature",price:179,veg:1,img:"assets/chole-bhature.jpg",desc:"Phoole hue bhature, amritsari chole aur sirke wale pyaaz."},
+ {id:"thali",cat:"main",name:"Taj Special Thali",price:299,veg:1,badge:"Full Daawat",img:"assets/thali.jpg",desc:"Dal, do sabzi, jeera rice, 2 naan, raita, papad aur meetha."},
+
+ {id:"veg-biryani",cat:"biryani",name:"Veg Dum Biryani",price:219,veg:1,desc:"Kesar chawal, sabziyon ki teh, raita ke saath."},
+ {id:"chicken-biryani",cat:"biryani",name:"Chicken Dum Biryani",price:299,veg:0,badge:"Bestseller",img:"assets/biryani.jpg",desc:"Handi seal khulti hai to khushboo pehle aati hai, swaad baad me."},
+ {id:"mutton-biryani",cat:"biryani",name:"Mutton Dum Biryani",price:379,veg:0,spicy:1,desc:"Gala hua mutton, birista aur pudine ki teh-daar biryani."},
+ {id:"egg-biryani",cat:"biryani",name:"Egg Biryani",price:249,veg:0,desc:"Masala ande ke saath dum chawal, salan free."},
+ {id:"jeera-rice",cat:"biryani",name:"Jeera Rice",price:149,veg:1,desc:"Ghee me bhuna jeera, dal ke saath perfect jodi."},
+
+ {id:"butter-naan",cat:"breads",name:"Butter Naan",price:49,veg:1,desc:"Tandoor se phula hua, upar makhan ki chamak."},
+ {id:"garlic-naan",cat:"breads",name:"Garlic Naan",price:69,veg:1,badge:"Bestseller",desc:"Lehsun-dhaniya wala naan, butter chicken ka saathi."},
+ {id:"lachha",cat:"breads",name:"Lachha Paratha",price:59,veg:1,desc:"Solah teh wala kurkura paratha, ghee me sekha."},
+ {id:"tandoori-roti",cat:"breads",name:"Tandoori Roti",price:25,veg:1,desc:"Gehu ke aate ki phulki roti, halki aur garam."},
+ {id:"cheese-naan",cat:"breads",name:"Cheese Naan",price:99,veg:1,desc:"Andar pighla cheese, upar kalonji — bachcho ka favourite."},
+
+ {id:"hakka",cat:"chinese",name:"Veg Hakka Noodles",price:199,veg:1,desc:"Smoky wok toss, kurkuri sabziyan, schezwan option bhi."},
+ {id:"manchurian",cat:"chinese",name:"Veg Manchurian",price:209,veg:1,desc:"Sabzi ke gole, lehsun-soya gravy me doobe hue."},
+ {id:"chilli-paneer",cat:"chinese",name:"Chilli Paneer Dry",price:249,veg:1,spicy:1,badge:"Bestseller",desc:"Teekhi chilli glaze, shimla mirch aur spring onion."},
+ {id:"fried-rice",cat:"chinese",name:"Veg Fried Rice",price:189,veg:1,desc:"Wok ki aanch wala chawal, manchurian ke saath best."},
+ {id:"chilli-chicken",cat:"chinese",name:"Chilli Chicken",price:289,veg:0,spicy:1,desc:"Kurkura chicken, teekhi-meethi chilli sauce."},
+
+ {id:"gulab",cat:"desserts",name:"Garam Gulab Jamun (4 pc)",price:99,veg:1,badge:"Bestseller",img:"assets/gulab-jamun.jpg",desc:"Chashni me doobe naram jamun, pista ki katran upar."},
+ {id:"kulfi",cat:"desserts",name:"Kulfi Falooda",price:149,veg:1,desc:"Matka kulfi, falooda sev aur rooh-afza ki dhaar."},
+ {id:"mango-lassi",cat:"desserts",name:"Mango Lassi",price:129,veg:1,img:"assets/mango-lassi.jpg",desc:"Aam aur dahi ki gaadhi lassi, upar malai ki teh."},
+ {id:"sweet-lassi",cat:"desserts",name:"Sweet Lassi",price:99,veg:1,desc:"Punjabi style meethi lassi, makhan ke gole ke saath."},
+ {id:"masala-chai",cat:"desserts",name:"Kulhad Masala Chai",price:49,veg:1,desc:"Adrak-elaichi wali chai, mitti ke kulhad me."},
+ {id:"cold-drink",cat:"desserts",name:"Cold Drink (300ml)",price:60,veg:1,desc:"Thandi-thandi, teekhe khane ke baad rahat."}
+];
+
+var PACKS=[
+ {id:"pack-mini",name:"Mini Thali",price:149,old:199,forWho:"Akele ke liye perfect lunch",featured:0,
+  items:["Dal tadka ya seasonal sabzi","2 tandoori roti","Jeera rice (chhota)","Salad + papad"]},
+ {id:"pack-special",name:"Taj Special Thali",price:299,old:399,forWho:"Sabse zyada bikne wala pack",featured:1,
+  items:["Dal makhani + paneer sabzi + mix veg","2 butter naan + jeera rice","Raita, salad aur papad","Gulab jamun (2 pc) meetha"]},
+ {id:"pack-family",name:"Family Combo",price:799,old:1049,forWho:"4-5 logo ki poori daawat",featured:0,
+  items:["Butter chicken ya paneer butter masala (bada)","Dal makhani + mix veg handi","Chicken/veg dum biryani (badi handi)","6 butter naan + 4 gulab jamun + lassi"]}
+];
+
+var REVIEWS=[
+ {id:"review-1",name:"Ramesh Gupta",meta:"Family dinner",stars:5,dish:"Butter Chicken",text:"Butter chicken ekdam hotel wala swaad! Gravy itni makhani thi ki bachche naan dubo-dubo kar khaate rahe. Ab har Sunday yahi aana hai."},
+ {id:"review-2",name:"Priya Sharma",meta:"Doston ke saath",stars:5,dish:"Special Thali",text:"299 ki thali me itna kuch! Dal makhani aur gulab jamun to kamaal. Pet bhar gaya, jeb halki nahi hui."},
+ {id:"review-3",name:"Mohd. Faizan",meta:"Biryani lover",stars:5,dish:"Chicken Biryani",text:"Handi khulte hi kesar ki khushboo poori table par fail gayi. Chicken naram, chawal ek-ek dana alag. Asli dum biryani yahi hai."},
+ {id:"review-4",name:"Sunita Verma",meta:"Birthday party",stars:4,dish:"Paneer Tikka",text:"Paneer tikka angara teekha aur dhuaan-daar, bilkul tandoor se garam aaya. Staff ne birthday par table sajaa diya, dil khush ho gaya."},
+ {id:"review-5",name:"Arjun Singh",meta:"Roz ka khana",stars:5,dish:"Dal + Garlic Naan",text:"Main roz lunch yahi karta hu. Dal makhani ghar jaisi, garlic naan phula hua garam. Daam bhi sahi, swaad bhi sahi."},
+ {id:"review-6",name:"Kavita Yadav",meta:"Family ke saath",stars:5,dish:"Gulab Jamun",text:"Khana to badhiya tha hi, aakhir me garam gulab jamun ne sabka man jeet liya. Kulhad chai ke saath perfect ending!"}
+];
+
+
+var SPECIALS=["butter-chicken","paneer-tikka","chicken-biryani","gulab"];
+MENU.forEach(function(d,i){d.sortOrder=i;if(SPECIALS.indexOf(d.id)>=0)d.special=1;if(d.available==null)d.available=true});
+PACKS.forEach(function(p,i){p.sortOrder=i});
+
+/* ================================================================
+   ADMIN PANEL + FIREBASE (GitHub Pages)
+   ----------------------------------------------------------------
+   Firebase setup HO GAYA hai (free Spark plan):
+   - Project: taj-restaurant-2ee8a, neeche asal config laga hai.
+   - Authentication Email/Password ON, admin user ban gaya hai
+     (ADMIN_EMAIL = nilaymotabhai@gmail.com, password owner ne set kiya).
+   - Firestore production mode (asia-south1 / Mumbai), security
+     rules publish ho gaye hain.
+   Bacha hua kaam: nayi index.html + admin.html GitHub repo ke root
+   me upload karo, yahan login karke ek baar Seed dabao — phir
+   saara menu/packs/reviews/settings database se chalega.
+   Note: apiKey password nahi hoti; suraksha Rules + login se aati hai.
+   ================================================================ */
+var FIREBASE_CONFIG = {
+  apiKey: "AIzaSyBmX9SOpoDLpMZk3JLUI14keq9xtNn8ZoM",
+  authDomain: "taj-restaurant-2ee8a.firebaseapp.com",
+  projectId: "taj-restaurant-2ee8a",
+  storageBucket: "taj-restaurant-2ee8a.firebasestorage.app",
+  messagingSenderId: "373045229779",
+  appId: "1:373045229779:web:c3a8c1346084cc1f73bc26"
+};
+var ADMIN_EMAIL = "nilaymotabhai@gmail.com";
+
+var FB = {ready:false, loading:null, auth:null, db:null, user:null, bookingsUnsub:null, bookings:[], seeded:{}};
+function fbConfigured(){
+  return !!(FIREBASE_CONFIG && FIREBASE_CONFIG.apiKey && FIREBASE_CONFIG.projectId);
+}
+function adminEmailSet(){ return !!ADMIN_EMAIL; }
+function firestoreRulesText(){
+  var em = ADMIN_EMAIL;
+  return "rules_version = '2';\n" +
+  "service cloud.firestore {\n" +
+  "  match /databases/{database}/documents {\n" +
+  "    function isAdmin() {\n" +
+  "      return request.auth != null\n" +
+  "        && request.auth.token.email == '" + em + "';\n" +
+  "    }\n" +
+  "    match /dishes/{id}      { allow read: if true; allow write: if isAdmin(); }\n" +
+  "    match /packs/{id}       { allow read: if true; allow write: if isAdmin(); }\n" +
+  "    match /reviews/{id}     { allow read: if true; allow write: if isAdmin(); }\n" +
+  "    match /textReviews/{id} { allow read: if true; allow write: if isAdmin(); }\n" +
+  "    match /settings/{id}    { allow read: if true; allow write: if isAdmin(); }\n" +
+  "    match /bookings/{id} {\n" +
+  "      allow create: if request.resource.data.status == 'New'\n" +
+  "                    && request.resource.data.total is number\n" +
+  "                    && request.resource.data.total >= 0\n" +
+  "                    && request.resource.data.total < 100000;\n" +
+  "      allow read, update, delete: if isAdmin();\n" +
+  "    }\n" +
+  "  }\n" +
+  "}";
+}
+function setupGuideHTML(){
+  return '<p class="admin-note"><b>✅ Firebase setup ho gaya hai</b> — project <b>taj-restaurant-2ee8a</b> (free Spark plan), asal config is file me lag gaya hai, admin login <b>nilaymotabhai@gmail.com</b> ban gaya hai, Firestore database (Mumbai / asia-south1) aur security rules bhi publish ho gaye hain. Ab bas ye 3 kaam bache hain:</p>' +
+  '<ol class="admin-steps">' +
+  '<li><b>GitHub par nayi files daalo:</b> repository <b>taj-restaurant</b> ke sabse upar (root me) nayi <b>index.html</b> aur <b>admin.html</b> upload karo — purani index.html replace ho jayegi aur admin.html uske saath rahega. <b>assets</b> folder pehle se hai, use chhedna mat. 1–2 minute me website update ho jayegi.</li>' +
+  '<li><b>Admin panel kholo aur login karo:</b> browser me <b>tajrestaurantsagar.github.io/taj-restaurant/admin.html</b> kholo (website par admin ka koi button nahi hai, ye page sirf tumhare liye hai). Email bhara milega — apna banaya hua password daalkar login karo.</li>' +
+  '<li><b>Ek baar Seed dabao:</b> login ke baad <b>"Pehli baar data upload karo (Seed)"</b> dabao, "Pakka? Phir dabao" aaye to dobara dabao — abhi ke 37 dishes, packs, guest photos, reviews aur settings database me chale jayenge. Seed se pehle website built-in data se bilkul waisi hi chalti hai; seed ke baad jo bhi yahan badloge, customers ko turant dikhega.</li>' +
+  '</ol>' +
+  '<p class="admin-note"><b>Ho gaya wala hissa (dobara karne ki zarurat nahi):</b><br>✅ Firebase project + web app config file me laga<br>✅ Authentication Email/Password ON + admin user bana<br>✅ Firestore production mode (asia-south1 / Mumbai)<br>✅ Neeche wale security rules publish</p>' +
+  '<p class="admin-note"><b>Firestore Rules — ye pehle se publish hain</b> (sirf reference ke liye; kabhi dobara lagane pade to ye copy karke Firebase console → Firestore → Rules me paste karke Publish karna):</p>' +
+  '<div class="admin-code" data-rules-box></div>' +
+  '<div class="admin-actions"><button class="admin-btn ghost small" type="button" data-copy-rules>📋 Rules Copy Karo</button></div>' +
+  '<p class="admin-note">Ek sach baat: Firebase config ki <b>apiKey password nahi hoti</b> — wo har website me dikhti hai, ye normal hai. Asli taala upar wale Rules aur tumhara admin password hai, password kisi ko mat dena. GitHub repository public hoti hai, isliye website ka code sab dekh sakte hain — number/address waise bhi website par public hai.</p>';
+}
+function fillSetupGuides(){
+  ["#setupGuideInner","#setupGuideOuter"].forEach(function(sel){
+    var el = $(sel); if(!el) return;
+    el.innerHTML = setupGuideHTML();
+    var box = el.querySelector("[data-rules-box]");
+    if(box) box.textContent = firestoreRulesText();
+  });
+  $$("[data-copy-rules]").forEach(function(b){
+    b.addEventListener("click", function(){ copyText(firestoreRulesText(), "Rules copy ho gaye — Firebase ke Rules tab me paste karo ✓"); });
+  });
+}
+
+/* ---------- settings apply (address / number / insta / hours / offer) ---------- */
+var SETTINGS = {
+  address: "Makronia Highway Road, Sagar",
+  whatsapp: "917067967637",
+  instagram: "https://www.instagram.com/devv____97/",
+  hours: "Roz subah 11 baje – raat 11 baje",
+  offerText: "", offerOn: false
+};
+
+/* ---------- guest photos (Reviews) ---------- */
+var GUESTS = [
+  {id:"guest-coffee-cheers", img:"assets/guest-coffee-cheers.jpg", cap:"Garam coffee ke saath cheers — meethi baatein, meetha pal", tag:"★ Coffee moment ☕", alt:"Do guest garam coffee ke cup uthakar cheers karte hue"},
+  {id:"guest-grand-thali", img:"assets/guest-grand-thali.jpg", cap:"Shaahi daawat wali table — roti, sabzi aur dher saara swaad", tag:"★ Grand thali moment", alt:"Badi table par roti, sabzi aur kai dishes ke saath guest"},
+  {id:"guest-filter-coffee", img:"assets/guest-filter-coffee.jpg", cap:"Filter coffee + crispy dosa — doston ke saath perfect nashta", tag:"★ Filter coffee + dosa", alt:"Table par filter coffee aur dosa ke saath muskurate guest"},
+  {id:"guest-family-dinner", img:"assets/guest-family-dinner.jpg", cap:"Family dinner ka sukoon — garam khana, apno ka saath", tag:"★ Family dinner", alt:"Restaurant me family table par khana khaate hue"},
+  {id:"guest-cafe-counter", img:"assets/guest-cafe-counter.jpg", cap:"Cafe corner ki shanti — coffee ki khushboo, araam ka pal", tag:"★ Cafe corner", alt:"Cafe counter ke paas baithkar araam karte guest"},
+  {id:"guest-dining-hall", img:"assets/guest-dining-hall.jpg", cap:"Araam-daar dining hall — family ke saath baith kar khao", tag:"★ Dining hall", alt:"Saja hua araam-daar restaurant dining hall"}
+];
+
+/* ---------- Firebase load (lazy, sirf config ho tab) ---------- */
+function loadScript(src){
+  return new Promise(function(resolve, reject){
+    var s = document.createElement("script");
+    s.src = src; s.onload = resolve;
+    s.onerror = function(){ reject(new Error("load fail: " + src)); };
+    document.head.appendChild(s);
+  });
+}
+function loadFirebase(){
+  if(FB.ready) return Promise.resolve(true);
+  if(FB.loading) return FB.loading;
+  if(!fbConfigured()) return Promise.resolve(false);
+  var base = "https://www.gstatic.com/firebasejs/10.12.2/";
+  FB.loading = loadScript(base + "firebase-app-compat.js")
+    .then(function(){ return loadScript(base + "firebase-auth-compat.js"); })
+    .then(function(){ return loadScript(base + "firebase-firestore-compat.js"); })
+    .then(function(){
+      if(!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+      FB.auth = firebase.auth();
+      FB.db = firebase.firestore();
+      FB.ready = true;
+      watchAuth();
+      watchPublicData();
+      return true;
+    })
+    .catch(function(err){
+      FB.loading = null;
+      adminStatus("Firebase load nahi ho paya — internet check karo. Website abhi purane data se chal rahi hai.", "err");
+      return false;
+    });
+  return FB.loading;
+}
+function normalizeDish(id, d, i){
+  return { id:id, cat:d.cat || d.category || "main", name:d.name || "Dish",
+    price:+d.price || 0, veg:(d.veg === 0 || d.veg === false) ? 0 : 1,
+    badge:d.badge || "", spicy:d.spicy ? 1 : 0, special:d.special ? 1 : 0,
+    available:d.available !== false, img:d.img || d.image || "",
+    desc:d.desc || d.description || "", sortOrder:(d.sortOrder != null ? +d.sortOrder : i) };
+}
+function normalizePack(id, p, i){
+  var items = Array.isArray(p.items) ? p.items :
+    String(p.items || "").split("\n").map(function(x){ return x.trim(); }).filter(Boolean);
+  return { id:id, name:p.name || "Pack", price:+p.price || 0, old:+p.old || 0,
+    forWho:p.forWho || "", featured:p.featured ? 1 : 0, items:items,
+    sortOrder:(p.sortOrder != null ? +p.sortOrder : i) };
+}
+function bySort(a, b){ return (a.sortOrder || 0) - (b.sortOrder || 0); }
+function watchPublicData(){
+  if(!FB.db) return;
+  FB.db.collection("dishes").onSnapshot(function(snap){
+    if(snap.empty) return;
+    FB.seeded.dishes = true; /* seed nahi hua — built-in menu chalta rahe */
+    var arr = [];
+    snap.forEach(function(doc){ arr.push(normalizeDish(doc.id, doc.data(), arr.length)); });
+    arr.sort(bySort); MENU = arr; renderAdminLists();
+  }, function(){});
+  FB.db.collection("packs").onSnapshot(function(snap){
+    if(snap.empty) return;
+    FB.seeded.packs = true;
+    var arr = [];
+    snap.forEach(function(doc){ arr.push(normalizePack(doc.id, doc.data(), arr.length)); });
+    arr.sort(bySort); PACKS = arr; renderAdminLists();
+  }, function(){});
+  FB.db.collection("reviews").onSnapshot(function(snap){
+    if(snap.empty) return;
+    FB.seeded.reviews = true;
+    var arr = [];
+    snap.forEach(function(doc){ var d = doc.data();
+      arr.push({ id:doc.id, img:d.img || d.image || "", cap:d.cap || d.caption || "",
+        tag:d.tag || "", alt:d.alt || d.cap || "", sortOrder:(d.sortOrder != null ? +d.sortOrder : arr.length) }); });
+    arr.sort(bySort); GUESTS = arr; renderAdminLists();
+  }, function(){});
+  FB.db.collection("textReviews").onSnapshot(function(snap){
+    if(snap.empty) return;
+    FB.seeded.textReviews = true;
+    var arr = [];
+    snap.forEach(function(doc){ var d = doc.data();
+      arr.push({ id:doc.id, name:d.name || "Guest", meta:d.meta || "", stars:Math.max(1, Math.min(5, +d.stars || 5)),
+        dish:d.dish || "", text:d.text || "", sortOrder:(d.sortOrder != null ? +d.sortOrder : arr.length) }); });
+    arr.sort(bySort); REVIEWS = arr; renderAdminLists();
+  }, function(){});
+  FB.db.collection("settings").doc("main").onSnapshot(function(doc){
+    if(!doc.exists) return;
+    var d = doc.data();
+    ["address","whatsapp","instagram","hours","offerText"].forEach(function(k){
+      if(d[k] != null && d[k] !== "") SETTINGS[k] = d[k];
+    });
+    if(d.offerOn != null) SETTINGS.offerOn = !!d.offerOn;
+    fillSettingsForm();
+  }, function(){});
+}
+
+/* ---------- admin panel UI ---------- */
+var adminOverlay = document.body;
+function adminStatus(msg, kind){
+  var el = $("#adminStatus"); if(!el) return;
+  el.textContent = msg;
+  el.className = "admin-status" + (kind ? " " + kind : "");
+}
+function fbErrorMsg(err){
+  var code = (err && err.code) || "";
+  if(code.indexOf("permission-denied") >= 0)
+    return "Permission nahi mili — Firebase ke Rules sahi se paste/publish hue hain ya nahi, aur ADMIN_EMAIL tumhare login email se match karta hai ya nahi, ye check karo.";
+  if(code.indexOf("wrong-password") >= 0 || code.indexOf("invalid-credential") >= 0 || code.indexOf("invalid-login") >= 0)
+    return "Email ya password galat hai. Firebase Authentication me banaya gaya admin email/password daalo.";
+  if(code.indexOf("user-not-found") >= 0)
+    return "Ye email Firebase me bana hi nahi hai. Pehle Authentication → Users me admin user banao.";
+  if(code.indexOf("too-many-requests") >= 0)
+    return "Bahut baar galat password try ho gaya — thodi der ruk kar phir try karo.";
+  if(code.indexOf("network") >= 0)
+    return "Internet ki dikkat lagti hai — connection check karke phir try karo.";
+  return "Kuch gadbad ho gayi" + (err && err.message ? " (" + err.message + ")" : "") + " — phir try karo.";
+}
+function openAdmin(){
+  fillSetupGuides();
+  if(!fbConfigured()){
+    $("#adminLoginForm").hidden = true;
+    $("#adminPanel").hidden = true;
+    $("#adminSetupBox").hidden = false;
+    adminStatus("⚠️ Firebase connect nahi ho paya — internet check karke page refresh karo. Neeche setup guide hai. Tab tak website purane data se bilkul sahi chal rahi hai.", "err");
+    return;
+  }
+  $("#adminSetupBox").hidden = true;
+  adminStatus("Firebase se jud raha hai…");
+  loadFirebase().then(function(ok){
+    if(!ok){
+      $("#adminLoginForm").hidden = true;
+      $("#adminSetupBox").hidden = false;
+      return;
+    }
+    updateAdminAuthUI();
+  });
+}
+
+function updateAdminAuthUI(){
+  var logged = !!(FB.user && adminEmailSet() &&
+    (FB.user.email || "").toLowerCase() === ADMIN_EMAIL.toLowerCase());
+  $("#adminLoginForm").hidden = logged;
+  $("#adminPanel").hidden = !logged;
+  $("#adminSetupBox").hidden = true;
+  if(logged){
+    $("#adminWho").textContent = "✅ Login: " + FB.user.email;
+    adminStatus("Swagat hai! Jo bhi yahan badloge, wo turant sab customers ko dikhega. Pehli baar ho to upar wala Seed button dabakar abhi ka data database me bhej do.", "ok");
+    renderAdminLists();
+    fillSettingsForm();
+    watchBookings();
+  }else if(fbConfigured()){
+    adminStatus("Admin login karo — sirf " + (adminEmailSet() ? ADMIN_EMAIL : "admin email") + " chalega, jo Firebase Authentication me banaya gaya ho.");
+  }
+}
+function watchAuth(){
+  FB.auth.onAuthStateChanged(function(user){
+    if(user && adminEmailSet() && (user.email || "").toLowerCase() !== ADMIN_EMAIL.toLowerCase()){
+      FB.user = null;
+      FB.auth.signOut();
+      adminStatus("❌ Ye admin email nahi hai (" + user.email + "). Sirf " + ADMIN_EMAIL + " se login hoga.", "err");
+      updateAdminAuthUI();
+      return;
+    }
+    if(user && !adminEmailSet()){
+      FB.user = null;
+      FB.auth.signOut();
+      adminStatus("❌ Admin email set nahi hai — Setup Guide dekho.", "err");
+      return;
+    }
+    FB.user = user;
+    updateAdminAuthUI();
+  });
+}
+function watchBookings(){
+  if(!FB.db || FB.bookingsUnsub) return;
+  FB.bookingsUnsub = FB.db.collection("bookings").orderBy("createdAt", "desc").limit(100)
+    .onSnapshot(function(snap){
+      FB.bookings = [];
+      snap.forEach(function(doc){
+        var d = doc.data(); d._id = doc.id; FB.bookings.push(d);
+      });
+      renderBookings();
+    }, function(err){
+      var el = $("#bookingList");
+      if(el) el.innerHTML = '<div class="admin-empty">' + esc(fbErrorMsg(err)) + "</div>";
+    });
+}
+
+/* double-tap confirm (confirm() sandbox me nahi chalta) */
+function armConfirm(btn, label, fn){
+  if(btn.dataset.armed === "1"){
+    btn.dataset.armed = "";
+    btn.textContent = label;
+    fn();
+  }else{
+    btn.dataset.armed = "1";
+    btn.textContent = "Pakka? Phir dabao";
+    setTimeout(function(){
+      if(btn.dataset.armed === "1"){ btn.dataset.armed = ""; btn.textContent = label; }
+    }, 4000);
+  }
+}
+function slugify(name){
+  var s = String(name || "item").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return (s || "item") + "-" + Date.now().toString(36);
+}
+function displayImg(src){
+  src = src || "";
+  if(location.pathname.indexOf("/assets/") >= 0 && src.indexOf("assets/") === 0)
+    return src.slice("assets/".length);
+  return src;
+}
+function catLabel(cat){
+  var c = CATS.filter(function(x){ return x.id === cat; })[0];
+  return c ? c.label : cat;
+}
+
+/* photo upload -> chhoti compressed data-URL (Storage ki zaroorat nahi) */
+function compressImageFile(file, cb){
+  if(!file){ cb(""); return; }
+  var reader = new FileReader();
+  reader.onload = function(){
+    var img = new Image();
+    img.onload = function(){
+      var max = 700, w = img.width, h = img.height;
+      if(w > max || h > max){
+        var k = max / Math.max(w, h);
+        w = Math.round(w * k); h = Math.round(h * k);
+      }
+      var c = document.createElement("canvas");
+      c.width = w; c.height = h;
+      c.getContext("2d").drawImage(img, 0, 0, w, h);
+      var url = c.toDataURL("image/jpeg", 0.72);
+      if(url.length > 900000){
+        adminStatus("⚠️ Photo bahut badi hai, database me nahi jayegi. Chhoti / halki photo chuno ya photo ka link (URL) daalo.", "err");
+        cb(null); return;
+      }
+      cb(url);
+    };
+    img.onerror = function(){ adminStatus("Photo padh nahi paya — doosri photo try karo.", "err"); cb(null); };
+    img.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+}
+function bindFilePreview(fileSel, urlSel, prevSel){
+  var f = $(fileSel);
+  if(!f) return;
+  f.addEventListener("change", function(){
+    if(!f.files || !f.files[0]) return;
+    compressImageFile(f.files[0], function(url){
+      if(url){
+        $(urlSel).value = url;
+        var p = $(prevSel); p.src = url; p.classList.add("show");
+        adminStatus("Photo taiyaar hai (chhoti karke) — ab Save dabao.", "ok");
+      }
+      f.value = "";
+    });
+  });
+  $(urlSel).addEventListener("input", function(){
+    var p = $(prevSel), v = $(urlSel).value.trim();
+    if(v && v.indexOf("data:") !== 0){ p.src = v; p.classList.add("show"); }
+    else if(!v) p.classList.remove("show");
+  });
+}
+function setPreview(prevSel, url){
+  var p = $(prevSel);
+  if(url){ p.src = displayImg(url); p.classList.add("show"); }
+  else { p.removeAttribute("src"); p.classList.remove("show"); }
+}
+
+/* ---------- admin lists ---------- */
+function renderAdminLists(){
+  if(!$("#adminPanel") || $("#adminPanel").hidden) return;
+  renderDishList(); renderPackList(); renderGuestList(); renderReviewList();
+}
+function renderDishList(){
+  var el = $("#dishList"); if(!el) return;
+  var q = ($("#dishSearch").value || "").toLowerCase();
+  var cat = $("#dishFilterCat").value;
+  var list = MENU.filter(function(d){
+    return (cat === "all" || d.cat === cat) && d.name.toLowerCase().indexOf(q) >= 0;
+  });
+  if(!list.length){ el.innerHTML = '<div class="admin-empty">Koi dish nahi mili.</div>'; return; }
+  el.innerHTML = list.map(function(d){
+    return '<div class="admin-row' + (d.available === false ? " off" : "") + '">' +
+      (d.img ? '<img src="' + esc(displayImg(d.img)) + '" alt="">' : "") +
+      '<div class="grow"><b>' + esc(d.name) +
+      (d.special ? '<span class="admin-pill">⭐ Special</span>' : "") +
+      (d.available === false ? '<span class="admin-pill red">Band hai</span>' : '<span class="admin-pill green">Chalu</span>') +
+      "</b><small>" + esc(catLabel(d.cat)) + " · " + (d.veg ? "🟢 Veg" : "🔴 Non-veg") +
+      (d.spicy ? " · 🌶️ Teekha" : "") + (d.badge ? " · " + esc(d.badge) : "") + "</small></div>" +
+      '<span class="price-tag">' + inr(d.price) + "</span>" +
+      '<button class="admin-btn ghost small" type="button" data-dish-edit="' + esc(d.id) + '">✏️ Edit</button>' +
+      '<button class="admin-btn ghost small" type="button" data-dish-toggle="' + esc(d.id) + '">' +
+        (d.available === false ? "▶️ Chalu karo" : "⏸️ Band karo") + "</button>" +
+      '<button class="admin-btn danger small" type="button" data-dish-del="' + esc(d.id) + '">🗑️ Hatao</button>' +
+      "</div>";
+  }).join("");
+}
+function renderPackList(){
+  var el = $("#packList"); if(!el) return;
+  if(!PACKS.length){ el.innerHTML = '<div class="admin-empty">Abhi koi pack nahi hai — upar se add karo.</div>'; return; }
+  el.innerHTML = PACKS.map(function(p){
+    return '<div class="admin-row"><div class="grow"><b>' + esc(p.name) +
+      (p.featured ? '<span class="admin-pill">⭐ Sabse Popular</span>' : "") +
+      "</b><small>" + esc(p.forWho || "") + " · " + (p.items || []).length + " cheezein</small></div>" +
+      '<span class="price-tag">' + (p.old ? "<s style=\"color:var(--faint);font-weight:600\">" + inr(p.old) + "</s> " : "") + inr(p.price) + "</span>" +
+      '<button class="admin-btn ghost small" type="button" data-pack-edit="' + esc(p.id) + '">✏️ Edit</button>' +
+      '<button class="admin-btn danger small" type="button" data-pack-del="' + esc(p.id) + '">🗑️ Hatao</button></div>';
+  }).join("");
+}
+function renderGuestList(){
+  var el = $("#guestList"); if(!el) return;
+  if(!GUESTS.length){ el.innerHTML = '<div class="admin-empty">Abhi koi guest photo nahi hai.</div>'; return; }
+  el.innerHTML = GUESTS.map(function(g){
+    return '<div class="admin-row"><img src="' + esc(displayImg(g.img)) + '" alt="">' +
+      '<div class="grow"><b>' + esc(g.cap) + "</b><small>" + esc(g.tag || "") + "</small></div>" +
+      '<button class="admin-btn ghost small" type="button" data-guest-edit="' + esc(g.id) + '">✏️ Edit</button>' +
+      '<button class="admin-btn danger small" type="button" data-guest-del="' + esc(g.id) + '">🗑️ Hatao</button></div>';
+  }).join("");
+}
+function renderReviewList(){
+  var el = $("#reviewList"); if(!el) return;
+  if(!REVIEWS.length){ el.innerHTML = '<div class="admin-empty">Abhi koi text review nahi hai.</div>'; return; }
+  el.innerHTML = REVIEWS.map(function(r){
+    return '<div class="admin-row"><div class="grow"><b>' + esc(r.name) +
+      ' <span class="admin-pill">' + r.stars + "★</span></b><small>" +
+      esc(r.meta || "") + (r.dish ? " · " + esc(r.dish) : "") + " — " + esc(r.text) + "</small></div>" +
+      '<button class="admin-btn ghost small" type="button" data-review-edit="' + esc(r.id || "") + '">✏️ Edit</button>' +
+      '<button class="admin-btn danger small" type="button" data-review-del="' + esc(r.id || "") + '">🗑️ Hatao</button></div>';
+  }).join("");
+}
+function renderBookings(){
+  var el = $("#bookingList"); if(!el) return;
+  if(!FB.bookings.length){
+    el.innerHTML = '<div class="admin-empty">Abhi koi booking nahi aayi. Website se booking/order aate hi yahan dikhega.</div>';
+    return;
+  }
+  el.innerHTML = FB.bookings.map(function(b){
+    var when = "";
+    if(b.createdAt && b.createdAt.toDate)
+      when = b.createdAt.toDate().toLocaleString("hi-IN", {day:"numeric", month:"short", hour:"numeric", minute:"2-digit"});
+    var items = (b.items || []).map(function(it){
+      return "• " + esc(it.name) + " × " + it.qty + " — " + inr(it.lineTotal) + " (" + inr(it.price) + " each)";
+    }).join("<br>");
+    var phoneDigits = String(b.phone || "").replace(/\D/g, "");
+    if(phoneDigits.length === 10) phoneDigits = "91" + phoneDigits;
+    var status = b.status || "New";
+    return '<div class="admin-row"><div class="grow">' +
+      "<b>" + esc(b.name || "Plate Order") +
+      '<span class="admin-pill' + (status === "New" ? "" : status === "Cancelled" ? " red" : " green") + '">' + esc(status) + "</span></b>" +
+      "<small>" + (b.type === "order" ? "🍽️ Plate order" : "📋 Table booking") +
+      (when ? " · " + esc(when) : "") +
+      (b.phone ? " · 📞 " + esc(b.phone) : "") +
+      (b.date ? "<br>📅 " + esc(b.date) + (b.time ? " · " + esc(b.time) : "") + (b.guests ? " · " + esc(b.guests) : "") : "") +
+      (b.address ? "<br>📍 " + esc(b.address) : "") + "</small>" +
+      (items ? '<div class="booking-items">' + items + "<br><b>Total: " + inr(b.total || 0) + "</b></div>"
+             : '<div class="booking-items"><b>Total: ' + inr(b.total || 0) + "</b></div>") +
+      "</div>" +
+      '<select data-booking-status="' + esc(b._id) + '" aria-label="Booking status">' +
+        ["New","Confirmed","Done","Cancelled"].map(function(s){
+          return '<option' + (s === status ? " selected" : "") + ">" + s + "</option>";
+        }).join("") + "</select>" +
+      (phoneDigits ? '<a class="admin-btn ghost small" style="display:inline-flex;align-items:center" target="_blank" rel="noopener" href="https://wa.me/' +
+        phoneDigits + "?text=" + encodeURIComponent("Namaste " + (b.name || "") + " ji, Taj Restaurant se — aapki booking ke baare me baat karni thi.") +
+        '">💬 WhatsApp</a>' : "") +
+      '<button class="admin-btn danger small" type="button" data-booking-del="' + esc(b._id) + '">🗑️ Hatao</button>' +
+      "</div>";
+  }).join("");
+}
+function fillSettingsForm(){
+  if(!$("#setAddress")) return;
+  $("#setAddress").value = SETTINGS.address || "";
+  $("#setWhatsapp").value = SETTINGS.whatsapp || "";
+  $("#setInstagram").value = SETTINGS.instagram || "";
+  $("#setHours").value = SETTINGS.hours || "";
+  $("#setOffer").value = SETTINGS.offerText || "";
+  $("#setOfferOn").checked = !!SETTINGS.offerOn;
+}
+
+/* ---------- save helpers ---------- */
+function seedGuard(collection){
+  if(["dishes","packs","reviews","textReviews"].indexOf(collection) >= 0 && !FB.seeded[collection]){
+    adminStatus("⚠️ Pehle upar wala \"Pehli baar data upload karo (Seed)\" button dabao — abhi ka saara data database me jayega, uske baad hi edit/add/hatana chalega. (Seed bina ek dish save karne se baaki menu gayab ho sakta hai.)", "err");
+    return false;
+  }
+  return true;
+}
+function saveDoc(collection, id, data, okMsg){
+  if(!FB.db){ adminStatus("Firebase connect nahi hai — pehle setup karo.", "err"); return Promise.resolve(false); }
+  if(!seedGuard(collection)) return Promise.resolve(false);
+  return FB.db.collection(collection).doc(id).set(data, {merge:true})
+    .then(function(){ adminStatus("✅ " + okMsg, "ok"); toast(okMsg + " ✓"); return true; })
+    .catch(function(err){ adminStatus("❌ " + fbErrorMsg(err), "err"); return false; });
+}
+function deleteDoc(collection, id, okMsg){
+  if(!FB.db) return;
+  if(!seedGuard(collection)) return;
+  FB.db.collection(collection).doc(id).delete()
+    .then(function(){ adminStatus("✅ " + okMsg, "ok"); toast(okMsg + " ✓"); })
+    .catch(function(err){ adminStatus("❌ " + fbErrorMsg(err), "err"); });
+}
+
+/* ---------- admin events ---------- */
+function resetDishForm(){
+  $("#dishForm").reset();
+  $("#dishId").value = "";
+  $("#dishAvailable").checked = true;
+  $("#dishFormTitle").textContent = "➕ Nayi Dish Add Karo";
+  $("#dishCancelEdit").hidden = true;
+  setPreview("#dishImgPrev", "");
+}
+function resetPackForm(){
+  $("#packForm").reset(); $("#packId").value = "";
+  $("#packFormTitle").textContent = "➕ Naya Pack / Offer Add Karo";
+  $("#packCancelEdit").hidden = true;
+}
+function resetGuestForm(){
+  $("#guestForm").reset(); $("#guestId").value = "";
+  $("#guestFormTitle").textContent = "📸 Guest Photo Add Karo";
+  $("#guestCancelEdit").hidden = true;
+  setPreview("#guestImgPrev", "");
+}
+function resetReviewForm(){
+  $("#reviewForm").reset(); $("#reviewId").value = "";
+  $("#reviewFormTitle").textContent = "⭐ Text Review Add Karo";
+  $("#reviewCancelEdit").hidden = true;
+}
+function switchAdminTab(name){
+  $$("[data-atab]").forEach(function(b){ b.classList.toggle("active", b.dataset.atab === name); });
+  $$("[data-apane]").forEach(function(p){ p.classList.toggle("active", p.dataset.apane === name); });
+}
+
+function initAdmin(){
+  /* Muse preview me ye page assets/ ke andar hota hai; GitHub par index.html ke saath */
+  if(location.pathname.indexOf("/assets/") >= 0) $("#adminClose").href = "../index.html";
+  openAdmin();
+
+  $$("[data-atab]").forEach(function(b){
+    b.addEventListener("click", function(){ switchAdminTab(b.dataset.atab); });
+  });
+  $("#adminSetupJump").addEventListener("click", function(){
+    $("#adminSetupBox").hidden = false;
+    fillSetupGuides();
+    $("#adminSetupBox").scrollIntoView({behavior: RM ? "auto" : "smooth"});
+  });
+
+  $("#adminLoginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    if(!fbConfigured()){
+      adminStatus("⚠️ Firebase connect nahi ho paya — internet check karo. Neeche setup guide hai.", "err");
+      $("#adminSetupBox").hidden = false; fillSetupGuides();
+      return;
+    }
+    var email = $("#adminEmail").value.trim(), pass = $("#adminPass").value;
+    if(!email || !pass){ adminStatus("Email aur password dono bharo.", "err"); return; }
+    if(adminEmailSet() && email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()){
+      adminStatus("❌ Ye admin email nahi hai. Sirf " + ADMIN_EMAIL + " chalega.", "err");
+      return;
+    }
+    var btn = $("#adminLoginBtn");
+    btn.disabled = true; btn.textContent = "Login ho raha hai…";
+    loadFirebase().then(function(ok){
+      if(!ok){ btn.disabled = false; btn.textContent = "Login Karo"; return; }
+      return FB.auth.signInWithEmailAndPassword(email, pass).then(function(){
+        btn.disabled = false; btn.textContent = "Login Karo";
+        $("#adminPass").value = "";
+      });
+    }).catch(function(err){
+      btn.disabled = false; btn.textContent = "Login Karo";
+      adminStatus("❌ " + fbErrorMsg(err), "err");
+    });
+  });
+  $("#adminLogoutBtn").addEventListener("click", function(){
+    if(FB.bookingsUnsub){ FB.bookingsUnsub(); FB.bookingsUnsub = null; }
+    if(FB.auth) FB.auth.signOut();
+    adminStatus("Logout ho gaya. Website customers ke liye waisi hi chalti rahegi.", "ok");
+  });
+
+  /* Seed: built-in data pehli baar Firestore me */
+  $("#adminSeedBtn").addEventListener("click", function(){
+    var btn = this;
+    armConfirm(btn, "🌱 Pehli baar data upload karo (Seed)", function(){
+      if(!FB.db){ adminStatus("Firebase connect nahi hai.", "err"); return; }
+      btn.disabled = true; btn.textContent = "Data ja raha hai…";
+      var batch = FB.db.batch();
+      MENU.forEach(function(d, i){
+        batch.set(FB.db.collection("dishes").doc(d.id), {
+          name:d.name, price:d.price, cat:d.cat, desc:d.desc || "", img:d.img || "",
+          veg:d.veg ? 1 : 0, spicy:d.spicy ? 1 : 0, badge:d.badge || "",
+          special:d.special ? 1 : 0, available:d.available !== false, sortOrder:i
+        }, {merge:true});
+      });
+      PACKS.forEach(function(p, i){
+        batch.set(FB.db.collection("packs").doc(p.id), {
+          name:p.name, price:p.price, old:p.old || 0, forWho:p.forWho || "",
+          items:p.items || [], featured:p.featured ? 1 : 0, sortOrder:i
+        }, {merge:true});
+      });
+      GUESTS.forEach(function(g, i){
+        batch.set(FB.db.collection("reviews").doc(g.id), {
+          img:g.img, cap:g.cap, tag:g.tag || "", alt:g.alt || g.cap, sortOrder:i
+        }, {merge:true});
+      });
+      REVIEWS.forEach(function(r, i){
+        batch.set(FB.db.collection("textReviews").doc(r.id || ("review-" + (i + 1))), {
+          name:r.name, meta:r.meta || "", stars:r.stars, dish:r.dish || "", text:r.text, sortOrder:i
+        }, {merge:true});
+      });
+      batch.set(FB.db.collection("settings").doc("main"), {
+        address:SETTINGS.address, whatsapp:SETTINGS.whatsapp, instagram:SETTINGS.instagram,
+        hours:SETTINGS.hours, offerText:SETTINGS.offerText || "", offerOn:!!SETTINGS.offerOn
+      }, {merge:true});
+      batch.commit().then(function(){
+        btn.disabled = false; btn.textContent = "🌱 Pehli baar data upload karo (Seed)";
+        FB.seeded = {dishes:true, packs:true, reviews:true, textReviews:true};
+        adminStatus("✅ Seed ho gaya! Ab saara menu, packs, reviews aur settings database me hai — yahi panel se sab badlo, customers ko turant dikhega.", "ok");
+        toast("Data database me chala gaya ✓");
+      }).catch(function(err){
+        btn.disabled = false; btn.textContent = "🌱 Pehli baar data upload karo (Seed)";
+        adminStatus("❌ Seed nahi hua. " + fbErrorMsg(err), "err");
+      });
+    });
+  });
+
+  /* Dishes */
+  bindFilePreview("#dishFile", "#dishImg", "#dishImgPrev");
+  bindFilePreview("#guestFile", "#guestImg", "#guestImgPrev");
+  $("#dishSearch").addEventListener("input", renderDishList);
+  $("#dishFilterCat").addEventListener("change", renderDishList);
+  $("#dishCancelEdit").addEventListener("click", resetDishForm);
+  $("#dishForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#dishName").value.trim();
+    var price = +$("#dishPrice").value;
+    if(!name || !(price >= 0)){ adminStatus("Dish ka naam aur sahi price bharo.", "err"); return; }
+    var id = $("#dishId").value || slugify(name);
+    var existing = MENU.filter(function(d){ return d.id === id; })[0];
+    var sortVal = $("#dishSort").value === "" ?
+      (existing && existing.sortOrder != null ? existing.sortOrder : MENU.length + 10) :
+      +$("#dishSort").value;
+    saveDoc("dishes", id, {
+      name:name, price:price, cat:$("#dishCat").value, veg:+$("#dishVeg").value,
+      desc:$("#dishDesc").value.trim(), img:$("#dishImg").value.trim(),
+      badge:$("#dishBadge").value.trim(), spicy:$("#dishSpicy").checked ? 1 : 0,
+      special:$("#dishSpecial").checked ? 1 : 0,
+      available:$("#dishAvailable").checked, sortOrder:sortVal
+    }, "Dish save ho gayi: " + name).then(function(ok){ if(ok) resetDishForm(); });
+  });
+
+  /* Packs */
+  $("#packCancelEdit").addEventListener("click", resetPackForm);
+  $("#packForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#packName").value.trim(), price = +$("#packPrice").value;
+    if(!name || !(price >= 0)){ adminStatus("Pack ka naam aur sahi price bharo.", "err"); return; }
+    var id = $("#packId").value || slugify(name);
+    var existing = PACKS.filter(function(p){ return p.id === id; })[0];
+    saveDoc("packs", id, {
+      name:name, price:price, old:+$("#packOld").value || 0,
+      forWho:$("#packFor").value.trim(),
+      items:$("#packItems").value.split("\n").map(function(x){ return x.trim(); }).filter(Boolean),
+      featured:$("#packFeatured").checked ? 1 : 0,
+      sortOrder:(existing && existing.sortOrder != null ? existing.sortOrder : PACKS.length + 10)
+    }, "Pack save ho gaya: " + name).then(function(ok){ if(ok) resetPackForm(); });
+  });
+
+  /* Guest photos */
+  $("#guestCancelEdit").addEventListener("click", resetGuestForm);
+  $("#guestForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var cap = $("#guestCap").value.trim(), img = $("#guestImg").value.trim();
+    if(!cap || !img){ adminStatus("Caption aur photo (link ya upload) dono chahiye.", "err"); return; }
+    var id = $("#guestId").value || slugify(cap.slice(0, 24));
+    var existing = GUESTS.filter(function(g){ return g.id === id; })[0];
+    saveDoc("reviews", id, {
+      cap:cap, tag:$("#guestTag").value.trim(), img:img, alt:cap,
+      sortOrder:(existing && existing.sortOrder != null ? existing.sortOrder : GUESTS.length + 10)
+    }, "Guest photo save ho gayi").then(function(ok){ if(ok) resetGuestForm(); });
+  });
+
+  /* Text reviews */
+  $("#reviewCancelEdit").addEventListener("click", resetReviewForm);
+  $("#reviewForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#reviewName").value.trim(), text = $("#reviewText").value.trim();
+    if(!name || !text){ adminStatus("Naam aur review dono bharo.", "err"); return; }
+    var id = $("#reviewId").value || slugify(name);
+    var existing = REVIEWS.filter(function(r){ return r.id === id; })[0];
+    saveDoc("textReviews", id, {
+      name:name, stars:+$("#reviewStars").value, meta:$("#reviewMeta").value.trim(),
+      dish:$("#reviewDish").value.trim(), text:text,
+      sortOrder:(existing && existing.sortOrder != null ? existing.sortOrder : REVIEWS.length + 10)
+    }, "Review save ho gaya").then(function(ok){ if(ok) resetReviewForm(); });
+  });
+
+  /* Settings */
+  $("#settingsForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var wa = $("#setWhatsapp").value.replace(/\D/g, "");
+    if(wa.length === 10) wa = "91" + wa;
+    var data = {
+      address:$("#setAddress").value.trim() || SETTINGS.address,
+      whatsapp:wa || SETTINGS.whatsapp,
+      instagram:$("#setInstagram").value.trim() || SETTINGS.instagram,
+      hours:$("#setHours").value.trim() || SETTINGS.hours,
+      offerText:$("#setOffer").value.trim(),
+      offerOn:$("#setOfferOn").checked
+    };
+    saveDoc("settings", "main", data, "Settings save ho gayi").then(function(ok){
+      if(ok){ Object.assign(SETTINGS, data); }
+    });
+  });
+
+  /* list buttons (edit / delete / toggle / booking status) */
+  adminOverlay.addEventListener("click", function(e){
+    var b;
+    if((b = e.target.closest("[data-dish-edit]"))){
+      var d = MENU.filter(function(x){ return x.id === b.dataset.dishEdit; })[0];
+      if(!d) return;
+      $("#dishId").value = d.id; $("#dishName").value = d.name; $("#dishPrice").value = d.price;
+      $("#dishCat").value = d.cat; $("#dishVeg").value = d.veg ? "1" : "0";
+      $("#dishDesc").value = d.desc || "";
+      $("#dishImg").value = (d.img && d.img.indexOf("data:") === 0) ? d.img : (d.img || "");
+      $("#dishBadge").value = d.badge || "";
+      $("#dishSort").value = (d.sortOrder != null ? d.sortOrder : "");
+      $("#dishSpicy").checked = !!d.spicy;
+      $("#dishSpecial").checked = !!d.special;
+      $("#dishAvailable").checked = d.available !== false;
+      $("#dishFormTitle").textContent = "✏️ Dish Edit Karo: " + d.name;
+      $("#dishCancelEdit").hidden = false;
+      setPreview("#dishImgPrev", d.img || "");
+      $("#dishForm").scrollIntoView({behavior: RM ? "auto" : "smooth"});
+    }
+    else if((b = e.target.closest("[data-dish-toggle]"))){
+      var td = MENU.filter(function(x){ return x.id === b.dataset.dishToggle; })[0];
+      if(td) saveDoc("dishes", td.id, {available: td.available === false},
+        td.available === false ? td.name + " chalu ho gayi" : td.name + " band kar di (customers ko nahi dikhegi)");
+    }
+    else if((b = e.target.closest("[data-dish-del]"))){
+      var delId = b.dataset.dishDel;
+      armConfirm(b, "🗑️ Hatao", function(){ deleteDoc("dishes", delId, "Dish hata di"); });
+    }
+    else if((b = e.target.closest("[data-pack-edit]"))){
+      var p = PACKS.filter(function(x){ return x.id === b.dataset.packEdit; })[0];
+      if(!p) return;
+      $("#packId").value = p.id; $("#packName").value = p.name; $("#packPrice").value = p.price;
+      $("#packOld").value = p.old || ""; $("#packFor").value = p.forWho || "";
+      $("#packItems").value = (p.items || []).join("\n");
+      $("#packFeatured").checked = !!p.featured;
+      $("#packFormTitle").textContent = "✏️ Pack Edit Karo: " + p.name;
+      $("#packCancelEdit").hidden = false;
+      $("#packForm").scrollIntoView({behavior: RM ? "auto" : "smooth"});
+    }
+    else if((b = e.target.closest("[data-pack-del]"))){
+      var packDelId = b.dataset.packDel;
+      armConfirm(b, "🗑️ Hatao", function(){ deleteDoc("packs", packDelId, "Pack hata diya"); });
+    }
+    else if((b = e.target.closest("[data-guest-edit]"))){
+      var g = GUESTS.filter(function(x){ return x.id === b.dataset.guestEdit; })[0];
+      if(!g) return;
+      $("#guestId").value = g.id; $("#guestCap").value = g.cap;
+      $("#guestTag").value = g.tag || ""; $("#guestImg").value = g.img || "";
+      $("#guestFormTitle").textContent = "✏️ Guest Photo Edit Karo";
+      $("#guestCancelEdit").hidden = false;
+      setPreview("#guestImgPrev", g.img || "");
+      $("#guestForm").scrollIntoView({behavior: RM ? "auto" : "smooth"});
+    }
+    else if((b = e.target.closest("[data-guest-del]"))){
+      var guestDelId = b.dataset.guestDel;
+      armConfirm(b, "🗑️ Hatao", function(){ deleteDoc("reviews", guestDelId, "Guest photo hata di"); });
+    }
+    else if((b = e.target.closest("[data-review-edit]"))){
+      var r = REVIEWS.filter(function(x){ return x.id === b.dataset.reviewEdit; })[0];
+      if(!r){ adminStatus("Pehle Seed dabakar reviews database me bhejo, phir edit hoga.", "err"); return; }
+      $("#reviewId").value = r.id; $("#reviewName").value = r.name;
+      $("#reviewStars").value = String(r.stars); $("#reviewMeta").value = r.meta || "";
+      $("#reviewDish").value = r.dish || ""; $("#reviewText").value = r.text;
+      $("#reviewFormTitle").textContent = "✏️ Review Edit Karo: " + r.name;
+      $("#reviewCancelEdit").hidden = false;
+      $("#reviewForm").scrollIntoView({behavior: RM ? "auto" : "smooth"});
+    }
+    else if((b = e.target.closest("[data-review-del]"))){
+      var revDelId = b.dataset.reviewDel;
+      if(!revDelId){ adminStatus("Pehle Seed dabakar reviews database me bhejo, phir hatenge.", "err"); return; }
+      armConfirm(b, "🗑️ Hatao", function(){ deleteDoc("textReviews", revDelId, "Review hata diya"); });
+    }
+    else if((b = e.target.closest("[data-booking-del]"))){
+      var bkDelId = b.dataset.bookingDel;
+      armConfirm(b, "🗑️ Hatao", function(){ deleteDoc("bookings", bkDelId, "Booking hata di"); });
+    }
+  });
+  adminOverlay.addEventListener("change", function(e){
+    var sel = e.target.closest("[data-booking-status]");
+    if(sel && FB.db){
+      FB.db.collection("bookings").doc(sel.dataset.bookingStatus)
+        .update({status: sel.value})
+        .then(function(){ adminStatus("✅ Booking status: " + sel.value, "ok"); })
+        .catch(function(err){ adminStatus("❌ " + fbErrorMsg(err), "err"); });
+    }
+  });
+}
+
+
+fillSetupGuides();
+initAdmin();
+})();
+</script>
+</body>
+</html>
