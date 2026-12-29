@@ -41,7 +41,7 @@ section{position:relative;padding:clamp(64px,9vw,110px) 0;scroll-margin-top:84px
   background:radial-gradient(340px circle at var(--cx,50%) var(--cy,50%),rgba(245,158,11,.13),transparent 65%)}
 @media(pointer:fine){#cursorGlow.on{opacity:1}}
 
-/* ---------- cursor ke sath halki bhaap (desktop mouse) ---------- */
+/* ---------- cursor ke sath medium bhaap (desktop mouse) ---------- */
 #cursorSteam{position:fixed;inset:0;width:100%;height:100dvh;z-index:61;pointer-events:none}
 
 /* ---------- nav ---------- */
@@ -1630,21 +1630,21 @@ if(FINE&&!RM){
   },{passive:true});
 }
 
-/* cursor bhaap: ekdam halki, sirf arrow ke sath chale, piche trail na chhute (sirf mouse/pen, touch par nahi) */
+/* cursor bhaap: medium — saaf dikhe par bhaari nahi, sirf arrow ke sath chale, piche trail na chhute (sirf mouse/pen, touch par nahi) */
 if(FINE&&!RM){
   var steamC=$("#cursorSteam"),steamX=steamC.getContext("2d"),steamPs=[],steamRaf=0,steamLastFrame=0;
   var steamSprite=document.createElement("canvas");steamSprite.width=steamSprite.height=128;
   var ssx=steamSprite.getContext("2d"),sg=ssx.createRadialGradient(64,64,4,64,64,62);
-  sg.addColorStop(0,"rgba(255,248,230,.55)");sg.addColorStop(.4,"rgba(255,241,214,.22)");sg.addColorStop(1,"rgba(255,241,214,0)");
+  sg.addColorStop(0,"rgba(255,248,230,.68)");sg.addColorStop(.4,"rgba(255,241,214,.30)");sg.addColorStop(1,"rgba(255,241,214,0)");
   ssx.fillStyle=sg;ssx.fillRect(0,0,128,128);
   function sizeSteam(){steamC.width=window.innerWidth;steamC.height=window.innerHeight}
   sizeSteam();window.addEventListener("resize",sizeSteam);
   var lastMX=null,lastMY=null,curMX=null,curMY=null,steamCarry=0;
   function steamPuff(x,y){
-    if(steamPs.length>=10)steamPs.shift();
-    steamPs.push({x:x,y:y,ox:Math.random()*10-5,oy:2+Math.random()*5,
-      r:7+Math.random()*5,sway:Math.random()*6.28,swaySpd:2+Math.random()*1.4,
-      life:0,max:0.32+Math.random()*0.13,a:0.10+Math.random()*0.06});
+    if(steamPs.length>=16)steamPs.shift();
+    steamPs.push({x:x,y:y,ox:Math.random()*14-7,oy:3+Math.random()*6,
+      r:12+Math.random()*6,sway:Math.random()*6.28,swaySpd:2+Math.random()*1.4,
+      life:0,max:0.6+Math.random()*0.2,a:0.22+Math.random()*0.08});
   }
   function drawSteam(t){
     steamRaf=0;
@@ -1652,12 +1652,12 @@ if(FINE&&!RM){
     steamX.clearRect(0,0,steamC.width,steamC.height);
     steamPs=steamPs.filter(function(p){return p.life<p.max});
     steamPs.forEach(function(p){
-      p.life+=dt;p.sway+=p.swaySpd*dt;p.r+=8*dt;
+      p.life+=dt;p.sway+=p.swaySpd*dt;p.r+=14*dt;
       /* wisp arrow ko pakad kar chale: har frame cursor ke paas kheench aaye, piche na reh jaye */
       if(curMX!==null){
-        var pull=Math.min(1,dt*16);
-        p.x+=(curMX+p.ox+Math.sin(p.sway)*3-p.x)*pull;
-        p.y+=(curMY+p.oy-p.life*16-p.y)*pull;
+        var pull=Math.min(1,dt*12);
+        p.x+=(curMX+p.ox+Math.sin(p.sway)*4-p.x)*pull;
+        p.y+=(curMY+p.oy-p.life*22-p.y)*pull;
       }
       var k=p.life/p.max,alpha=p.a*Math.sin(Math.PI*Math.min(k,1));
       steamX.save();steamX.globalAlpha=alpha;
@@ -1677,11 +1677,11 @@ if(FINE&&!RM){
     if(dist>320){lastMX=e.clientX;lastMY=e.clientY;steamCarry=0;steamPs=[];return}
     steamCarry+=dist;
     var spawned=0;
-    while(steamCarry>=30&&spawned<2){
-      steamCarry-=30;spawned++;
+    while(steamCarry>=24&&spawned<3){
+      steamCarry-=24;spawned++;
       steamPuff(e.clientX,e.clientY);
     }
-    if(spawned===2)steamCarry=Math.min(steamCarry,29);
+    if(spawned===3)steamCarry=Math.min(steamCarry,23);
     lastMX=e.clientX;lastMY=e.clientY;
     if(spawned&&!document.hidden&&!steamRaf)steamRaf=requestAnimationFrame(drawSteam);
   },{passive:true});
