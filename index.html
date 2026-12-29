@@ -2055,38 +2055,35 @@ $("#bookForm").addEventListener("submit",function(e){
    FIREBASE DATA LAYER (GitHub Pages ke liye taiyaar)
    Admin panel alag page par hai: admin.html (customers ko nahi dikhta).
    ----------------------------------------------------------------
-   SETUP (ek baar):
-   1) console.firebase.google.com par free project banao.
-   2) Project me Web App (</>) add karo — wahan firebaseConfig milega.
-   3) Neeche FIREBASE_CONFIG me wo values paste karo aur ADMIN_EMAIL
-      me apna email likho. (Config Partner ko bhej do to wo laga dega.)
-   4) Firebase me Authentication > Email/Password ON karo, phir
-      Users me apna admin email + password banao.
-   5) Firestore Database banao (production mode), Rules tab me
-      admin panel ke Setup Guide wala rules code paste karke Publish karo.
-   6) Website GitHub par daalo: index.html + assets folder, phir
-      repo Settings > Pages > Branch: main / root > Save.
+   Firebase setup HO GAYA hai (free Spark plan):
+   - Project: taj-restaurant-2ee8a, neeche asal config laga hai.
+   - Authentication Email/Password ON, admin user ban gaya hai.
+   - Firestore production mode (asia-south1 / Mumbai), security
+     rules publish ho gaye hain (neeche reference ke liye diye hain).
+   Website Firestore se live data padhti hai (onSnapshot). Jab tak
+   admin panel se pehli baar Seed nahi hota (collections khaali hain),
+   website built-in data se bilkul pehle jaisi chalti hai.
+   Bacha hua kaam: nayi index.html + admin.html GitHub repo ke root
+   me upload karo, admin me login karke ek baar Seed dabao.
    Note: apiKey password nahi hoti; suraksha Rules + login se aati hai.
-   Jab tak config placeholder hai, website purane built-in data se
-   bilkul pehle jaisi chalegi — kuch nahi tootega.
    ================================================================ */
 var FIREBASE_CONFIG = {
-  apiKey: "YAHAN_APNA_API_KEY_PASTE_KARO",
-  authDomain: "YAHAN_PROJECT_ID.firebaseapp.com",
-  projectId: "YAHAN_PROJECT_ID",
-  storageBucket: "YAHAN_PROJECT_ID.appspot.com",
-  messagingSenderId: "YAHAN_SENDER_ID",
-  appId: "YAHAN_APP_ID"
+  apiKey: "AIzaSyBmX9SOpoDLpMZk3JLUI14keq9xtNn8ZoM",
+  authDomain: "taj-restaurant-2ee8a.firebaseapp.com",
+  projectId: "taj-restaurant-2ee8a",
+  storageBucket: "taj-restaurant-2ee8a.firebasestorage.app",
+  messagingSenderId: "373045229779",
+  appId: "1:373045229779:web:c3a8c1346084cc1f73bc26"
 };
-var ADMIN_EMAIL = "YAHAN_APNA_ADMIN_EMAIL_LIKHO@example.com";
-/* Firestore Rules (Firebase console > Firestore > Rules me paste karo,
-   ADMIN_EMAIL_YAHAN_LIKHO ki jagah apna asal admin email):
+var ADMIN_EMAIL = "nilaymotabhai@gmail.com";
+/* Firestore Rules — ye Firebase console me pehle se publish hain
+   (sirf reference ke liye):
    rules_version = '2';
    service cloud.firestore {
      match /databases/{database}/documents {
        function isAdmin() {
          return request.auth != null
-           && request.auth.token.email == 'ADMIN_EMAIL_YAHAN_LIKHO';
+           && request.auth.token.email == 'nilaymotabhai@gmail.com';
        }
        match /dishes/{id}      { allow read: if true; allow write: if isAdmin(); }
        match /packs/{id}       { allow read: if true; allow write: if isAdmin(); }
@@ -2108,11 +2105,9 @@ var ADMIN_EMAIL = "YAHAN_APNA_ADMIN_EMAIL_LIKHO@example.com";
 
 var FB = {ready:false, loading:null, auth:null, db:null, user:null, bookingsUnsub:null, bookings:[], seeded:{}};
 function fbConfigured(){
-  return FIREBASE_CONFIG && FIREBASE_CONFIG.apiKey &&
-    FIREBASE_CONFIG.apiKey.indexOf("YAHAN") !== 0 &&
-    FIREBASE_CONFIG.projectId && FIREBASE_CONFIG.projectId.indexOf("YAHAN") !== 0;
+  return !!(FIREBASE_CONFIG && FIREBASE_CONFIG.apiKey && FIREBASE_CONFIG.projectId);
 }
-function adminEmailSet(){ return ADMIN_EMAIL && ADMIN_EMAIL.indexOf("YAHAN") !== 0; }
+function adminEmailSet(){ return !!ADMIN_EMAIL; }
 
 /* ---------- settings apply (address / number / insta / hours / offer) ---------- */
 var SETTINGS = {
